@@ -1,0 +1,16 @@
+            - name: Virtual Kubernetes Cluster
+  # You may pin to the exact commit or the version.
+  # uses: UffizziCloud/cluster-action@a942aad6b44b81cfa23aa0865eca8cbdab0f31ee
+  uses: UffizziCloud/cluster-action@v1.0.1
+  with:
+    # URL to Uffizzi
+    server: # optional, default is https://app.uffizzi.com/
+    # Name of the Uffizzi cluster which is going to get created
+    cluster-name: 
+    # Path to kubeconfig file.
+    kubeconfig: # optional, default is ${{ github.workspace }}/kubeconfig
+    # Path to the k8s manifest file that needs to be applied
+    k8s-manifest-file: # optional, default is 
+    # Specify whether to create or delete a cluster
+    action: # optional, default is create
+          
